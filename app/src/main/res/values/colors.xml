@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+
+    <color name="back_color">#10A9FF</color>
+
+    <!-- Primary brand colors -->
+    <color name="colorPrimary">#1FA1FF</color>
+    <color name="colorPrimaryDark">#0D8AFF</color>
+    <color name="colorAccent">#3BA6FF</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#F9FBFD</color>
+    <color name="colorSurface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnBackground">#1C1C1C</color>
+    <color name="colorOnSurface">#4F5B67</color>
+
+
+    <color name="edt_back_color">#FF000000</color>
+
+        <color name="purple_200">#FFBB86FC</color>
+        <color name="purple_500">#FF6200EE</color>
+        <color name="purple_700">#FF3700B3</color>
+        <color name="teal_200">#FF03DAC5</color>
+        <color name="teal_700">#FF018786</color>
+
+        <color name="white">#FFFFFFFF</color>
+
+        <!-- Add the missing colors based on your error log -->
+        <color name="colorPrimaryVariant">#FF3700B3</color> <!-- Example color -->
+        <color name="colorSecondary">#FF03DAC5</color>      <!-- Example color -->
+        <color name="colorSecondaryVariant">#FF018786</color> <!-- Example color -->
+        <color name="text_input_box_stroke">#FF000000</color> <!-- Example color -->
+        <!-- Add any other colors listed in your error messages -->
+
+
+
+</resources>
